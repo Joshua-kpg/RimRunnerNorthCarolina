@@ -15877,6 +15877,21 @@
    "verified": true,
    "winner": "home"
   },
+  "5c43e6f5-70c7-40fd-816f-809a843ffea1": {
+   "awayMp": "cf0ac2e4-9f33-4205-9b3f-52edf982fc2c",
+   "awayScore": 29,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "gameId": "nc26-x609",
+   "gameType": "tournament",
+   "homeMp": "696e75d1-1771-4035-a758-443a447e28a6",
+   "homeScore": 72,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "5c481d3a-6dbb-4fa9-8d89-38d873f9d38e": {
    "awayMp": "d2a54a52-b1ac-4588-98de-94edd98a7d85",
    "awayScore": 62,
